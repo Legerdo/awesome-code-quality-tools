@@ -79,6 +79,7 @@ Godot의 GDScript는 CodeGraph의 확인된 지원 언어에 포함되지 않는
 
 <a id="agents"></a>
 
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | AI가 작성한 코드의 비밀정보 유출, 위험 명령, 변이 테스트·불안정 테스트 검사를 로컬·CI·git hook·MCP 도구로 동일하게 수행한다. | [ISC](https://github.com/z99wE/soloknuckle/blob/main/LICENSE) |
 ## AI 에이전트로 활용하기
 
 도구를 고르거나 이 목록을 관리할 때 쓸 스킬을 함께 제공한다. [AGENTS.md](AGENTS.md)에 작업 규칙을, [에이전트 안내](docs/AGENT-GUIDE.md)에 사용 예시를 정리했다.
